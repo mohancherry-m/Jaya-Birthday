@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Jaya Sankar | Our Story</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- INTRO SCREEN -->
+<div id="intro-screen">
+  <div class="intro-line" id="il1">My Life Ki Dosti</div>
+  <div class="intro-line" id="il2">Our Story...</div>
+  <div class="intro-line" id="il3">Some friendships are temporary...</div>
+  <div class="intro-line" id="il4">Some become Family.</div>
+  <div class="intro-line" id="il5">Our journey started in 2021...</div>
+</div>
+
+<!-- CAKE SCREEN -->
+<div id="cake-screen" style="display:none">
+  <div id="cake-wrapper">
+    <div class="cake">
+      <div class="plate"></div>
+      <div class="layer layer-b"></div>
+      <div class="layer layer-m"></div>
+      <div class="layer layer-t"></div>
+      <div class="icing"></div>
+      <div class="drip d1"></div><div class="drip d2"></div><div class="drip d3"></div>
+      <div class="candle c1"><div class="flame f1"></div></div>
+      <div class="candle c2"><div class="flame f2"></div></div>
+      <div class="candle c3"><div class="flame f3"></div></div>
+    </div>
+    <p class="cake-hint glow">Click to Blow the Candles! 🎂</p>
+  </div>
+  <div id="cake-msg" style="display:none;text-align:center">
+    <h1 class="hb-script glow">Happy Birthday</h1>
+    <h2 class="hb-name glow">Jaya Sankar</h2>
+    <p class="hb-from">From <span class="gold">Mohan ❤️ Suraj</span></p>
+    <button id="btnEnter" class="gbtn pulse">Enter Website</button>
+  </div>
+</div>
+
+<!-- PARTICLES -->
+<div id="particles-js"></div>
+<div class="aurora"></div>
+
+<!-- AUDIO -->
+<audio id="bgMusic" loop src="assets/BG Music/Song.mp3"></audio>
+<div id="audioBtn" class="audio-btn" title="Toggle Music" style="display:none">
+  <i id="audioIco" class="fas fa-volume-mute"></i>
+</div>
+
+<!-- FLOATING DECORATIONS -->
+<div class="float-decors" id="floatDecors" style="display:none">
+  <span class="fdecor star"  data-msg="A star was born today! ⭐" style="top:28%;left:3%"><i class="fas fa-star"></i></span>
+  <span class="fdecor heart" data-msg="Endless love for our brother ❤️" style="top:82%;left:13%"><i class="fas fa-heart"></i></span>
+  <span class="fdecor cam"   data-msg="So many memories captured 📸" style="top:8%;left:88%"><i class="fas fa-camera"></i></span>
+  <span class="fdecor music-note" data-msg="Our friendship has its own soundtrack 🎵" style="top:55%;left:96%"><i class="fas fa-music"></i></span>
+  <div class="ff" style="top:15%;left:20%"></div>
+  <div class="ff" style="top:60%;left:75%"></div>
+  <div class="ff" style="top:35%;left:92%"></div>
+  <div class="ff" style="top:78%;left:45%"></div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="mainContent" style="display:none;opacity:0">
+
+  <!-- HERO -->
+  <section id="hero" class="hero-section">
+    <div class="hero-bg" style="background-image:url('assets/images/Trio 1.jpeg')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-sub" data-aos="fade-down">Three Brothers · One Story</p>
+      <h1 class="hero-hb" data-aos="fade-up" data-aos-delay="200">Happy Birthday</h1>
+      <h2 class="hero-name" data-aos="zoom-in" data-aos-delay="400">Jaya Sankar</h2>
+      <p class="hero-from" data-aos="fade-up" data-aos-delay="600">From <span class="gold">Mohan ❤️ Suraj</span></p>
+    </div>
+    <div class="scroll-hint" id="scrollHint"><i class="fas fa-chevron-down"></i></div>
+  </section>
+
+  <!-- CHAPTER DIVIDER -->
+  <div class="chapter-divider" data-text="Let's rewind to where it all started..."></div>
+
+  <!-- BIRTHDAY BOY -->
+  <section id="sec-solo" class="chapter">
+    <div class="container">
+      <div class="ch-head" data-aos="fade-up">
+        <h2>Meet The Birthday Boy</h2>
+        <p>The man, the myth, the brother — Jaya Sankar.</p>
+      </div>
+      <div class="hslider" id="soloSlider"></div>
+    </div>
+  </section>
+
+  <!-- CHAPTER DIVIDER -->
+  <div class="chapter-divider" data-text="2021 — The year that changed everything..."></div>
+
+  <!-- 2021 MEETING -->
+  <section id="sec-2021" class="chapter">
+    <div class="container">
+      <div class="ch-head" data-aos="fade-up">
+        <span class="yr-badge">2021</span>
+        <h2>11th Standard</h2>
+      </div>
+      <div class="two-col">
+        <div class="col-text" data-aos="fade-right">
+          <p>We met as strangers in our 11th Standard in 2021. Little did we know, this was the prologue of an epic story. Walking into that classroom, none of us realized we were about to find our lifelong brothers.</p>
+          <p class="mt-3">That first year was when everything began — the jokes, the arguments, the bus rides, and slowly… an unbreakable brotherhood.</p>
+        </div>
+        <div class="col-img" data-aos="zoom-in" data-aos-delay="200">
+          <div class="polaroid clickimg" data-src="assets/images/Trio 3.jpeg">
+            <img src="assets/images/Trio 3.jpeg" alt="First Meeting" loading="lazy">
+            <p class="pol-cap">The Early Days</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <div class="quote-banner" data-aos="fade-in">
+    <i class="fas fa-quote-left"></i>&nbsp; "We met as classmates... but life made us brothers." &nbsp;<i class="fas fa-quote-right"></i>
+  </div>
+
+  <!-- SURPRISE CARD 1 -->
+  <div class="container surprise-wrap" data-aos="flip-up">
+    <div class="flip-card">
+      <div class="fc-front">
+        <i class="fas fa-gift fa-3x"></i>
+        <h3>A Memory is Waiting...</h3>
+        <p>Click to reveal</p>
+      </div>
+      <div class="fc-back">
+        <img src="assets/images/Trio 2.jpeg" alt="Memory" class="clickimg" data-src="assets/images/Trio 2.jpeg">
+        <p>The Journey Begins! 🚀</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- BUS JOURNEY -->
+  <section id="sec-bus" class="chapter">
+    <div class="container">
+      <div class="ch-head text-center" data-aos="fade-up">
+        <h2>Daily Bus Journey</h2>
+      </div>
+      <div class="cinematic-frame" data-aos="zoom-in" data-aos-delay="200">
+        <div class="clickimg" data-src="assets/images/Trio 4.jpeg">
+          <img src="assets/images/Trio 4.jpeg" alt="Bus Journey" loading="lazy">
+        </div>
+      </div>
+      <p class="sec-para text-center" data-aos="fade-up" data-aos-delay="400">The rides, the conversations, the jokes, the laughter... Those ordinary days slowly became our most unforgettable memories.</p>
+    </div>
+  </section>
+
+  <!-- CHAPTER DIVIDER -->
+  <div class="chapter-divider" data-text="And then came college..."></div>
+
+  <!-- COLLEGE DAYS -->
+  <section id="sec-college" class="chapter">
+    <div class="container">
+      <div class="ch-head text-center" data-aos="fade-up"><h2>College Days</h2></div>
+      <div class="two-col reverse-col">
+        <div class="col-text" data-aos="fade-left">
+          <p>Campus life, events, classrooms, and spending time together. Every single moment with our college friends became an unforgettable memory.</p>
+          <p class="mt-3">The backbench talks and endless laughter made these days beautiful. We lived those moments fully, never knowing how precious they'd become.</p>
+        </div>
+        <div class="img-stack" data-aos="fade-right" data-aos-delay="200">
+          <div class="stk-b clickimg" data-src="assets/images/Clg Group pic 3.jpeg"><img src="assets/images/Clg Group pic 3.jpeg" alt="College 3"></div>
+          <div class="stk-m clickimg" data-src="assets/images/CLg group pic 2.jpeg"><img src="assets/images/CLg group pic 2.jpeg" alt="College 2"></div>
+          <div class="stk-t clickimg" data-src="assets/images/Clg Group Pic 1.jpeg"><img src="assets/images/Clg Group Pic 1.jpeg" alt="College 1"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER DIVIDER -->
+  <div class="chapter-divider" data-text="But there was one bond that stood out..."></div>
+
+  <!-- ME & JAYA -->
+  <section id="sec-mejaya" class="chapter">
+    <div class="container">
+      <div class="ch-head text-center" data-aos="fade-up">
+        <h2 class="gold">Two Friends... One Unbreakable Bond</h2>
+      </div>
+      <div class="story-timeline">
+        <!-- Memory 1 -->
+        <div class="story-block left" data-aos="fade-up">
+          <div class="sb-dot"></div>
+          <div class="sb-img">
+            <div class="polaroid clickimg tilt-effect" data-src="assets/images/Me and Jaya 1.jpeg">
+              <img src="assets/images/Me and Jaya 1.jpeg" alt="The Beginning" loading="lazy">
+              <p class="pol-cap">The Beginning</p>
+            </div>
+          </div>
+          <div class="sb-text">
+            <h3>The Beginning</h3>
+            <p>Meeting in <span class="highlight-word">2021</span> changed everything. What started as simple first conversations and our daily bus journeys quickly blossomed into us becoming close friends.</p>
+          </div>
+        </div>
+        <!-- Memory 2 -->
+        <div class="story-block right" data-aos="fade-up">
+          <div class="sb-dot"></div>
+          <div class="sb-img">
+            <div class="polaroid clickimg tilt-effect" data-src="assets/images/Me and Jaya 2.jpeg">
+              <img src="assets/images/Me and Jaya 2.jpeg" alt="Standing Together" loading="lazy">
+              <p class="pol-cap">Standing Together</p>
+            </div>
+          </div>
+          <div class="sb-text">
+            <h3>Standing Together</h3>
+            <p>We built our friendship on trust and helping each other. From solving problems together to truly enjoying college life, we were always supporting each other.</p>
+          </div>
+        </div>
+        <!-- Memory 3 -->
+        <div class="story-block left" data-aos="fade-up">
+          <div class="sb-dot"></div>
+          <div class="sb-img">
+            <div class="polaroid clickimg tilt-effect" data-src="assets/images/Me and Jaya  3.jpeg">
+              <img src="assets/images/Me and Jaya  3.jpeg" alt="Brothers Forever" loading="lazy">
+              <p class="pol-cap">Brothers Forever</p>
+            </div>
+          </div>
+          <div class="sb-text">
+            <h3>Brothers Forever</h3>
+            <p><span class="highlight-word">Distance</span> couldn't stop us. Even in different colleges, our random meetups created lifetime memories. Here's to more <span class="highlight-word">Future Adventures</span> waiting for us!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SURPRISE CARD 2 -->
+  <div class="container surprise-wrap" data-aos="flip-up">
+    <div class="flip-card">
+      <div class="fc-front">
+        <i class="fas fa-question-circle fa-3x"></i>
+        <h3>Guess What's Next?</h3>
+        <p>Click to reveal</p>
+      </div>
+      <div class="fc-back">
+        <img src="assets/images/Trio 5.jpeg" alt="Memory" class="clickimg" data-src="assets/images/Trio 5.jpeg">
+        <p>The Three Musketeers! 💪</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- BROTHERHOOD -->
+  <section id="sec-brotherhood" class="chapter">
+    <div class="container text-center">
+      <div class="ch-head" data-aos="fade-up"><h2>Brotherhood</h2></div>
+      <p class="sec-para" data-aos="fade-up">Through all the roasting, laughing, and supporting one another, our trio was forged.</p>
+      <div class="mason-grid mt-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="mgitem wide clickimg" data-src="assets/images/Trio 6.jpeg"><img src="assets/images/Trio 6.jpeg" alt="Trio 6" loading="lazy"><div class="mgo">Always Together</div></div>
+        <div class="mgitem tall clickimg" data-src="assets/images/Trio 7.jpeg"><img src="assets/images/Trio 7.jpeg" alt="Trio 7" loading="lazy"><div class="mgo">Unbreakable</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER DIVIDER -->
+  <div class="chapter-divider" data-text="But life always brings changes..."></div>
+
+  <!-- DIFFERENT COLLEGES -->
+  <section id="sec-diff" class="chapter">
+    <div class="container text-center">
+      <div class="ch-head" data-aos="fade-up"><h2>Different Colleges</h2></div>
+      <p class="sec-para" data-aos="fade-up">Different campuses. Different cities. But distance couldn't stop our friendship. Instead, it made our bond even stronger.</p>
+      <div class="polaroid clickimg mt-4 d-inline" data-src="assets/images/Trio 8.jpeg" data-aos="zoom-in" data-aos-delay="200">
+        <img src="assets/images/Trio 8.jpeg" alt="Trio 8" loading="lazy">
+        <p class="pol-cap">Distance doesn't matter</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER DIVIDER -->
+  <div class="chapter-divider" data-text="Because we always found a way..."></div>
+
+  <!-- MEETUPS -->
+  <section id="sec-meetups" class="chapter">
+    <div class="container">
+      <div class="ch-head text-center" data-aos="fade-up"><h2>Random Meetups</h2></div>
+      <div class="timeline mt-4">
+        <div class="tl-item" data-aos="fade-right">
+          <div class="tl-content">
+            <div class="clickimg" data-src="assets/images/Trio 9.jpeg"><img src="assets/images/Trio 9.jpeg" alt="Meetup 1" loading="lazy" class="tl-img"></div>
+            <h3 class="gold">Tea Time</h3>
+            <p>Sometimes only for tea. Because real friendship doesn't need occasions.</p>
+          </div>
+        </div>
+        <div class="tl-item" data-aos="fade-left">
+          <div class="tl-content">
+            <div class="clickimg" data-src="assets/images/Trio 10.jpeg"><img src="assets/images/Trio 10.jpeg" alt="Meetup 2" loading="lazy" class="tl-img"></div>
+            <h3 class="gold">Just Chilling</h3>
+            <p>Whenever we met, it felt like no time had passed at all.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SURPRISE CARD 3 -->
+  <div class="container surprise-wrap" data-aos="flip-up">
+    <div class="flip-card">
+      <div class="fc-front">
+        <i class="fas fa-plane fa-3x"></i>
+        <h3>Ready for an adventure?</h3>
+        <p>Click to reveal</p>
+      </div>
+      <div class="fc-back">
+        <img src="assets/Trip images/Trip 1.jpeg" alt="Trip" class="clickimg" data-src="assets/Trip images/Trip 1.jpeg">
+        <p>Pack your bags! ✈️</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRIP -->
+  <section id="sec-trip" class="chapter">
+    <div class="container text-center">
+      <div class="ch-head" data-aos="fade-up">
+        <h2 class="gold">Our Lifetime Trip</h2>
+        <p>The final year trip... One of the most memorable chapters of our lives.</p>
+      </div>
+      <div class="hslider mt-4" id="tripSlider"></div>
+    </div>
+  </section>
+
+  <!-- CHAPTER DIVIDER -->
+  <div class="chapter-divider" data-text="You won't forget this one..."></div>
+
+  <!-- FUNNY MOMENTS -->
+  <section id="sec-funny" class="chapter">
+    <div class="container">
+      <div class="ch-head text-center" data-aos="fade-up">
+        <h2 class="fun-title">Crazy Moments 😂</h2>
+        <p>The funny, candid, and absolutely meme-worthy memories.</p>
+      </div>
+      <div class="crazy-gallery" id="crazyGallery"></div>
+    </div>
+  </section>
+
+  <!-- CHAPTER DIVIDER -->
+  <div class="chapter-divider" data-text="Every memory, all in one place..."></div>
+
+  <!-- MEMORY VAULT -->
+  <section id="sec-vault" class="chapter">
+    <div class="container">
+      <div class="ch-head text-center" data-aos="fade-up">
+        <h2>The Memory Vault</h2>
+        <p>Explore every moment by category.</p>
+      </div>
+      <div class="filter-bar" data-aos="fade-up">
+        <button class="fbtn active" data-cat="all">All</button>
+        <button class="fbtn" data-cat="solo">Birthday Boy</button>
+        <button class="fbtn" data-cat="mejaya">Me &amp; Jaya</button>
+        <button class="fbtn" data-cat="trio">Trio</button>
+        <button class="fbtn" data-cat="trip">Trip</button>
+        <button class="fbtn" data-cat="college">College</button>
+        <button class="fbtn" data-cat="funny">Funny</button>
+      </div>
+      <div class="mason-grid mt-4" id="vaultGrid"></div>
+    </div>
+  </section>
+
+  <!-- LETTER -->
+  <section id="sec-letter" class="chapter">
+    <div class="container">
+      <div class="paper-card" data-aos="fade-up" data-aos-duration="1500">
+        <h2 class="letter-greeting" data-aos="fade-up" data-aos-delay="200">Dear <span class="highlight-word">Brother</span>,</h2>
+        
+        <div class="letter-body">
+          <p data-aos="fade-up" data-aos-delay="400">From the moment we met in <span class="highlight-word">2021</span>, to becoming <span class="highlight-word">Family</span> — what an incredible journey it has been. Our days in college, those bus rides, the arguments, the epic roasting sessions, and all those random meetups — everything feels like a beautiful movie.</p>
+          
+          <p data-aos="fade-up" data-aos-delay="600">Even when life took us to different colleges, our bond only grew stronger. We might be in different places, but <span class="highlight-word">Distance</span> couldn't stop us. We are still together and there are so many <span class="highlight-word">Future Adventures</span> waiting for us.</p>
+          
+          <p data-aos="fade-up" data-aos-delay="800">On this special day, we just want to wish you all the <span class="highlight-word">Success</span>, happiness, health, and a long life. Never change who you are.</p>
+          
+          <p data-aos="fade-up" data-aos-delay="1000">Keep smiling, keep laughing, and keep being the amazing brother that you are.</p>
+        </div>
+        
+        <div class="letter-sig-area" data-aos="fade-up" data-aos-delay="1200">
+          <p class="sig-yours">With endless love,</p>
+          <div class="sig-name">Mohan &amp; Suraj</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SURPRISE BUTTON -->
+  <section id="sec-surprise" class="chapter text-center">
+    <button id="btnSurprise" class="gbtn pulse big-btn" data-aos="zoom-in">🎉 Open Final Surprise</button>
+    <div id="surpriseMsg" style="display:none;margin-top:40px">
+      <h1 class="glow gold-text hb-script">Happy Birthday</h1>
+      <h2 class="glow hb-name" style="color:var(--gold)">Jaya Sankar ❤️</h2>
+    </div>
+  </section>
+
+  <!-- ENDING -->
+  <section id="sec-ending" class="chapter text-center">
+    <div class="container">
+      <div class="final-frame clickimg" data-src="assets/images/Last Pic.jpeg" data-aos="fade-up" data-aos-duration="2000">
+        <img src="assets/images/Last Pic.jpeg" alt="Friends Forever">
+      </div>
+      <div class="ending-words" data-aos="fade-up" data-aos-delay="500">
+        <h1 class="ff-text glow">Friends Forever ❤️</h1>
+        <p class="ff-names">Jaya Sankar &bull; Mohan &bull; Suraj</p>
+        <p class="ff-quote" data-aos="fade-in" data-aos-delay="1000">"Our story doesn't end here. More memories are waiting."</p>
+        <h2 class="glow mt-4" style="color:#ff3366;font-size:2.5rem" data-aos="zoom-in" data-aos-delay="1500">Happy Birthday Brother ❤️</h2>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><p>Made with ❤️ by Mohan &amp; Suraj</p></footer>
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+  <div class="lb-bg"></div>
+  <span id="lbClose"><i class="fas fa-times"></i></span>
+  <span id="lbPrev"><i class="fas fa-chevron-left"></i></span>
+  <span id="lbNext"><i class="fas fa-chevron-right"></i></span>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt=""></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+
+<!-- TOAST -->
+<div id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
